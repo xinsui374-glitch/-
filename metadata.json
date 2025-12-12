@@ -1,0 +1,7 @@
+{
+  "name": "Han Xizai's Night Revels - Interactive Audio",
+  "description": "An interactive art experience using MediaPipe and Three.js where gestures play instruments within a painting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
